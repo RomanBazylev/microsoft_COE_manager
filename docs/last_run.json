@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-03T09:57:08.589521+00:00",
+  "run_at": "2026-12-04T16:42:35.489950+00:00",
   "trigger": "schedule",
   "dry_run": false,
   "fetched": 102,
@@ -10,9 +10,9 @@
     "dry_run": 0
   },
   "feed_health": {
-    "ok": 15,
+    "ok": 16,
     "degraded": 0,
     "empty": 0,
-    "error": 4
+    "error": 3
   }
 }
