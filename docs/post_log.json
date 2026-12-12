@@ -1,23 +1,5 @@
 [
   {
-    "channel": "need-help",
-    "source": "rss",
-    "feed_domain": "salesforce.stackexchange.com",
-    "feed_url": "https://salesforce.stackexchange.com/feeds",
-    "title": "jsPDF is not working in LWC",
-    "url": "https://salesforce.stackexchange.com/questions/410155/jspdf-is-not-working-in-lwc",
-    "summary": "Trying to generate PDF with JSPDF library but getting below error message when I'm trying to preview the PDF through Community or record pages in salesforce. Error TypeError: Cannot destructure property 'jsPDF' of 'window.jspdf' as it is undefined Here is the code I have written in my LWC import jsPDF from '@salesforce/resourceUrl/jsPDF'; import { loadScript } from 'lightning/platformResourceLoader'; renderedCallback() { Promise.all([ loadScript(this, jsPDF) ]); } generate() { const { jsPDF } = window.jspdf; const doc = new jsPDF('p', 'in', 'letter'); //Sets the text color setTextColor(ch1, ch",
-    "published": "2023-09-08T16:42:06Z",
-    "id": "b16fa2af6a655cb68d5b26fcf7365341",
-    "relevance_score": 0.43,
-    "reason": "Matched 1 channel keywords, 2 generic SF keywords",
-    "suggested_comment": "💡 This might help with common issues.",
-    "ai_summary": null,
-    "posted_at": "2026-08-05T10:43:14.166917+00:00",
-    "status": "posted",
-    "error": ""
-  },
-  {
     "channel": "topic-of-the-day",
     "source": "generated_tip",
     "title": "エージェント型AI時代におけるSalesforce開発者の未来",
@@ -11262,6 +11244,27 @@
     "suggested_comment": "📰 Latest from the Salesforce world.",
     "ai_summary": null,
     "posted_at": "2026-12-12T01:16:56.915864+00:00",
+    "status": "posted",
+    "error": ""
+  },
+  {
+    "channel": "salesforce-rss",
+    "source": "rss",
+    "feed_domain": "salesforce.com",
+    "feed_url": "https://www.salesforce.com/blog/feed/",
+    "title": "Field Service Scheduling & Optimization in the Agentforce Era",
+    "url": "https://www.salesforce.com/blog/architecting-for-agentic-scheduling/",
+    "summary": "Architecting for Agentic Scheduling",
+    "published": "Thu, 10 Dec 2026 10:41:21 +0000",
+    "id": "29617eaf6686527b9eb11b873e19e9a9",
+    "must_post": false,
+    "official": true,
+    "source_priority": 90,
+    "relevance_score": 0.33,
+    "reason": "Matched 1 channel keywords, 0 generic SF keywords",
+    "suggested_comment": "📰 Latest from the Salesforce world.",
+    "ai_summary": null,
+    "posted_at": "2026-12-12T23:30:11.645685+00:00",
     "status": "posted",
     "error": ""
   }
