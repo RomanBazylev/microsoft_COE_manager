@@ -1,18 +1,18 @@
 {
-  "run_at": "2026-12-13T23:19:43.257569+00:00",
+  "run_at": "2026-12-15T04:41:03.984703+00:00",
   "trigger": "schedule",
   "dry_run": false,
-  "fetched": 30,
-  "approved": 0,
+  "fetched": 102,
+  "approved": 6,
   "results": {
-    "posted": 0,
+    "posted": 5,
     "failed": 0,
     "dry_run": 0
   },
   "feed_health": {
-    "ok": 7,
+    "ok": 16,
     "degraded": 0,
     "empty": 0,
-    "error": 0
+    "error": 3
   }
 }
