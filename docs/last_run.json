@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-19T13:42:03.727184+00:00",
+  "run_at": "2026-12-20T13:55:51.848327+00:00",
   "trigger": "schedule",
   "dry_run": false,
   "fetched": 33,
-  "approved": 11,
+  "approved": 9,
   "results": {
     "posted": 2,
     "failed": 0,
