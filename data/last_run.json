@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-26T14:33:17.705348+00:00",
+  "run_at": "2026-12-27T14:56:43.428842+00:00",
   "trigger": "schedule",
   "dry_run": false,
   "fetched": 33,
-  "approved": 1,
+  "approved": 0,
   "results": {
-    "posted": 1,
+    "posted": 0,
     "failed": 0,
     "dry_run": 0
   },
